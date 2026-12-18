@@ -32,6 +32,6 @@ python render_video.py
 ## Author & Freelance Services
 
 **Kun Li** — Programmatic Motion Designer & Technical Visual Engineer  
-- Portfolio: [https://vikenlep.github.io](https://vikenlep.github.io)  
+- Portfolio: [https://kunlib.app](https://kunlib.app)  
 - Email: `vikenlep64@gmail.com`  
 - License: [MIT](LICENSE)
