@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+pylibs/
+chunks/
+audio/
+*.mp4
+*.wav
+*.m4a
+*.mp3

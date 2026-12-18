@@ -1,0 +1,104 @@
+{
+  "total_duration": 107.79,
+  "segments": [
+    {
+      "id": "01_intro",
+      "text": "数学界有一个悬赏一百万美元、一百六十多年无人解开的终极谜题——黎曼猜想。",
+      "file": "E:\\harness data\\聊天记录\\黎曼猜想科普视频\\audio\\01_intro.mp3",
+      "start": 0.6,
+      "duration": 7.32,
+      "end": 7.92,
+      "pause": 0.45
+    },
+    {
+      "id": "02_primes",
+      "text": "故事要从最基础的素数说起：二、三、五、七、十一……它们像散落在数轴上的孤岛，找不到简单的出现规律。",
+      "file": "E:\\harness data\\聊天记录\\黎曼猜想科普视频\\audio\\02_primes.mp3",
+      "start": 8.37,
+      "duration": 10.15,
+      "end": 18.52,
+      "pause": 0.45
+    },
+    {
+      "id": "03_staircase",
+      "text": "如果我们每遇到一个素数就向上走一级台阶，就会得到一条忽疏忽密、看似随机的素数阶梯。",
+      "file": "E:\\harness data\\聊天记录\\黎曼猜想科普视频\\audio\\03_staircase.mp3",
+      "start": 18.97,
+      "duration": 7.27,
+      "end": 26.24,
+      "pause": 0.65
+    },
+    {
+      "id": "04_smooth",
+      "text": "拉远来看，这条阶梯整体贴近一条光滑曲线。把这条光滑趋势拉直，剩下的就是素数分布的真实误差波。",
+      "file": "E:\\harness data\\聊天记录\\黎曼猜想科普视频\\audio\\04_smooth.mp3",
+      "start": 26.89,
+      "duration": 10.15,
+      "end": 37.04,
+      "pause": 0.65
+    },
+    {
+      "id": "05_music",
+      "text": "一八五九年，黎曼做出了惊人的发现：这条杂乱的误差波，其实可以拆解成无数条纯净正弦波的叠加，就像一首素数交响乐。",
+      "file": "E:\\harness data\\聊天记录\\黎曼猜想科普视频\\audio\\05_music.mp3",
+      "start": 37.69,
+      "duration": 10.06,
+      "end": 47.75,
+      "pause": 0.45
+    },
+    {
+      "id": "06_superpose",
+      "text": "叠加的音符越多，合成波就越精准地贴合真实的素数阶梯。而决定每个音符频率的，正是黎曼泽塔函数的零点。",
+      "file": "E:\\harness data\\聊天记录\\黎曼猜想科普视频\\audio\\06_superpose.mp3",
+      "start": 48.2,
+      "duration": 9.36,
+      "end": 57.56,
+      "pause": 0.65
+    },
+    {
+      "id": "07_plane",
+      "text": "把这些音符收束成光点，展开成一张二维复平面。黎曼猜想大胆预言：所有非平凡零点，都整齐排在实部等于二分之一这条金色直线上。",
+      "file": "E:\\harness data\\聊天记录\\黎曼猜想科普视频\\audio\\07_plane.mp3",
+      "start": 58.21,
+      "duration": 11.9,
+      "end": 70.11,
+      "pause": 0.65
+    },
+    {
+      "id": "08_drift",
+      "text": "为什么必须排成一条直线？如果哪怕只有一颗零点偏离了二分之一，它对应的声波就会失控放大，在素数世界里掀起刺耳的杂音。",
+      "file": "E:\\harness data\\聊天记录\\黎曼猜想科普视频\\audio\\08_drift.mp3",
+      "start": 70.76,
+      "duration": 10.85,
+      "end": 81.61,
+      "pause": 0.45
+    },
+    {
+      "id": "09_snap",
+      "text": "只有全部零点稳稳落在这条临界线上，素数的波动才被牢牢锁在最和谐的边界内。",
+      "file": "E:\\harness data\\聊天记录\\黎曼猜想科普视频\\audio\\09_snap.mp3",
+      "start": 82.06,
+      "duration": 7.18,
+      "end": 89.24,
+      "pause": 0.65
+    },
+    {
+      "id": "10_fly",
+      "text": "如今，人类用超级计算机验证了超过十万亿个零点，无一例外全部落在直线上。",
+      "file": "E:\\harness data\\聊天记录\\黎曼猜想科普视频\\audio\\10_fly.mp3",
+      "start": 89.89,
+      "duration": 7.42,
+      "end": 97.31,
+      "pause": 0.45
+    },
+    {
+      "id": "11_outro",
+      "text": "但数学需要的是对无穷的绝对证明。这条通往无穷的金色直线，至今仍在等待它的终极答案。",
+      "file": "E:\\harness data\\聊天记录\\黎曼猜想科普视频\\audio\\11_outro.mp3",
+      "start": 97.76,
+      "duration": 8.23,
+      "end": 105.99,
+      "pause": 1.8
+    }
+  ]
+}
